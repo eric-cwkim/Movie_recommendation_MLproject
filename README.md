@@ -7,6 +7,8 @@ Milestone2_team16
 This repository contains the code for Milestone 2 project of the MADS program.  
 We implemented both Supervised Learning and Unsupervised Learning pipelines to build a movie rating prediction model and a recommendation system.
 
+For exact checkout paths and data preparation prerequisites, see the [reproduction guide](docs/reproduction.md).
+
 ## Data Reproducibility Notice
 ```
 To ensure reproducibility and consistent results in both unsupervised and supervised learning models, this project uses a frozen version of the final dataset: df_final_frozen_62188.csv.
@@ -36,16 +38,16 @@ If you would like to download the full executable code, please click the link be
 1. Data_preparation/
 └── df_final_frozen_62188.csv
 
-2. Supervised_learning_modeling/
+2. Supervised learning_modeling/
 ├── supervised_pipeline.py
-├── SL_1_SMOTE_4Model(RF, XGBoost, LogiReg, KNN).ipynb
-├── SL_2_SMOTE_XGBoost_Hyper_tuning_4Model_Ensemble_Acc_0.6788_F1_0.6695.ipynb
-├── SL_3_NoSMOTE_XGBoost_Hyper_tuning_4Model_Ensemble_Acc_0.6897_F1_0.6619.ipynb
+├── SL_1_SMOTE_4Model(RF, XGBoost, LogiReg,KNN).ipynb
+├── SL_2_SMOTE_XGBoost_Hyper_tunning_4Model_Ensemble_Acc_0.6788_F1_0.6695.ipynb
+├── SL_3_NoSMOTE_XGBoost_Hyper_tunning_4Model_Ensemble_Acc_0.6897_F1_0.6619.ipynb
 └── SL_4_SMOTE_XGBoost(Hyper)_KNNRemoved_3Model_Ensemble_Acc_0.6922_F1_0.6677.ipynb
 
-3. Unsupervised_learning_analysis/
+3. Unsupervised learning_modeling/
 ├── UL_1_cluster_analysis_Kmeans_3d.ipynb
-└── UL_2_cluster_analysis_DBSCAN_Failure_Case.ipynb
+└── UL_2_cluster_analysis_DBSCAN_Failure Case.ipynb
 
 requirements.txt
 README.md
@@ -89,7 +91,7 @@ Model performance comparison bar chart
 Python version: 3.9
 Random seeds are fixed for consistent results
 SMOTE-resampled data is cached (optional)
-Trained models are saved in saved_models/ directory
+Model directories in this checkout: saved_models_1/ through saved_models_4/ under 2. Supervised learning_modeling/
 ```
 
 ## Requirements
