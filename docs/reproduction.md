@@ -38,3 +38,12 @@ The model directories present in the checkout are `saved_models_1/` through `sav
 ## Verification scope
 
 On 2026-12-14, the paths above and the README directory listing were checked against the complete GitHub repository tree. The shared Python source was inspected for its function-only entry structure and relative cache defaults. No dependency installation, full dataset download, notebook execution, model retraining, or metric reproduction was performed. Any new numerical result must be recorded separately from the original report.
+
+## Dependency and small-run findings — 2026-12-17
+
+See [dependency check](dependency-check.md) for two failed installation-resolution
+checks, a confirmed transformers/tokenizers pin conflict, and the exact commands.
+The [small data-helper check](../tools/smoke_data_helpers.py) passed three synthetic
+checks using the available numpy/pandas subset. It does not validate full pipeline
+imports, the pinned environment, or the original model metrics. Full setup remains
+blocked pending a separately validated compatible environment.

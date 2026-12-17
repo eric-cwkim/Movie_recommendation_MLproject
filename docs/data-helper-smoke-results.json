@@ -1,0 +1,24 @@
+{
+  "data_kind": "synthetic",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scope": "AST-extracted existing data helpers only; not full pipeline import",
+  "checks_passed": 3,
+  "cleaned_runtime": [
+    90.0,
+    100.0,
+    110.0
+  ],
+  "cleaned_year": [
+    2000.0,
+    2005.0,
+    2010.0
+  ],
+  "labels": [
+    0,
+    1
+  ],
+  "all_missing_columns_remain_missing": true,
+  "full_dependency_install_verified": false
+}
